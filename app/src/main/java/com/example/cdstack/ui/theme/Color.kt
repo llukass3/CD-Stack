@@ -2,10 +2,12 @@ package com.example.cdstack.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+val CD_White = Color(0xFFFFFFFF)
+val CD_Light_Gray = Color(0xFFF2F2F2)
+val CD_Medium_Gray = Color(0xFF999999)
+val CD_Dark_Gray = Color(0xFF666666)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val CD_Blue = Color(0xFF6CC6E6)
+val CD_Purple = Color(0xFFCEAEEB)
+val CD_Turquoise = Color(0xFF99FFD5)
+val CD_Green = Color(0xFF62FA3B)

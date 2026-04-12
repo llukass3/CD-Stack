@@ -11,26 +11,29 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 
+//TODO: configure these values
 private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
+    primary = CD_Dark_Gray,
+    secondary = CD_Medium_Gray,
+    tertiary = CD_Purple,
+    background = CD_White,
+    onPrimary = CD_White,
+    onSecondary = CD_White,
+    onTertiary = CD_White,
+    onBackground = CD_Dark_Gray,
+    onSurface = CD_Dark_Gray,
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
+    primary = CD_Dark_Gray,
+    secondary = CD_Medium_Gray,
+    tertiary = CD_Purple,
+    background = CD_White,
+    onPrimary = CD_White,
+    onSecondary = CD_White,
+    onTertiary = CD_White,
+    onBackground = CD_Dark_Gray,
+    onSurface = CD_Dark_Gray,
 )
 
 @Composable
